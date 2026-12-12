@@ -174,7 +174,7 @@ final class LookupHelper
     }
 
     /**
-     * @return array<int, string|non-empty-array<mixed>>
+     * @return array{string, string, non-empty-array<mixed>}
      */
     private function getCache(Lead|Company $entity, bool $notify): array
     {
