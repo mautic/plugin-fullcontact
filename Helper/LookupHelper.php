@@ -15,7 +15,7 @@ use MauticPlugin\MauticFullContactBundle\Integration\FullContactIntegration;
 use MauticPlugin\MauticFullContactBundle\Services\FullContact_Company;
 use MauticPlugin\MauticFullContactBundle\Services\FullContact_Person;
 use Monolog\Logger;
-use Symfony\Bundle\FrameworkBundle\Routing\Router;
+use Symfony\Component\Routing\DependencyInjection\Router;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
 final class LookupHelper
